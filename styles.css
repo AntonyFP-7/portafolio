@@ -246,6 +246,11 @@ ul { margin: 0; padding: 0; list-style: none; }
 .contact__inner > div > p:last-child { margin-top: 1rem; color: rgb(255 255 255 / .82); font-size: 1.1rem; }
 @media (max-width: 860px) { .contact__inner { grid-template-columns: 1fr; } }
 @media (prefers-color-scheme: dark) { .contact { background: #2a1d6e; } }
+.contact__cv { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
+.btn--light { background: #fff; color: #2a1d6e; }
+.btn--light:hover { filter: brightness(.95); }
+.btn--outline-light { border-color: rgb(255 255 255 / .5); color: #fff; }
+.btn--outline-light:hover { border-color: #fff; background: rgb(255 255 255 / .1); }
 .contact__list { display: grid; gap: .6rem; }
 .contact__list a {
   display: flex; flex-direction: column; padding: 1rem 1.25rem; border-radius: 14px;

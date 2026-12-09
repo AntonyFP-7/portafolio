@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>José Antony Flores Paz · Desarrollador Full-Stack y móvil</title>
+  <meta name="description" content="Desarrollador Full-Stack y móvil en Perú. Laravel, Flutter, APIs REST y bases de datos. Creador de Estantia y de la plataforma Aprendizaje Contable.">
+  <meta name="theme-color" content="#6237E8">
+  <meta property="og:title" content="José Antony Flores Paz · Desarrollador Full-Stack y móvil">
+  <meta property="og:description" content="Laravel, Flutter, APIs REST y bases de datos. Proyectos: Estantia y Aprendizaje Contable.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://antony.estantia.app/">
+  <meta property="og:image" content="https://antony.estantia.app/assets/foto.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%236237E8'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#proyectos">Ir a los proyectos</a>
+
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="nav__brand" href="#inicio">Antony Flores</a>
+      <nav aria-label="Principal">
+        <ul class="nav__links">
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li><a class="nav__cta" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Presentación -->
+    <section class="hero wrap">
+      <div class="hero__text">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Disponible para proyectos freelance y empleo</p>
+        <h1>José Antony<br>Flores Paz</h1>
+        <p class="hero__role">Desarrollador Full-Stack y móvil</p>
+        <p class="hero__lead">
+          Más de 5 años construyendo APIs, plataformas web y apps para Android e iOS.
+          Me encargo del producto completo: backend en Laravel, apps en Flutter,
+          base de datos y servidor en producción.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#proyectos">Ver proyectos</a>
+          <a class="btn btn--ghost" href="https://wa.me/51979749304" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
+        </div>
+        <ul class="hero__meta">
+          <li>Chiclayo, Perú</li>
+          <li>Ingeniero de Sistemas</li>
+          <li><a href="https://github.com/AntonyFP-7" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/jos%C3%A9-antony-flores-paz-ab6266243/" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+      <figure class="hero__photo">
+        <img src="assets/foto.jpg" width="400" height="400" alt="Foto de José Antony Flores Paz">
+      </figure>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos" class="section">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="kicker">Proyectos</p>
+          <h2>Productos completos, de la base de datos a la tienda de apps</h2>
+        </header>
+
+        <!-- Estantia -->
+        <article class="project project--feature">
+          <div class="project__intro">
+            <div class="project__title">
+              <img src="assets/estantia/logo.svg" width="56" height="56" alt="">
+              <div>
+                <h3>Estantia</h3>
+                <p class="project__tag">Producto propio · Web, Android e iOS</p>
+              </div>
+            </div>
+            <p>
+              Plataforma para organizar libros PDF en estanterías y leerlos en la web o en el celular,
+              retomando siempre en la página donde te quedaste. La diseñé y la desarrollé de principio a fin:
+              API, web, app móvil, pagos, infraestructura y publicación en las tiendas.
+            </p>
+            <ul class="features">
+              <li><strong>Lector de PDF</strong> sincronizado entre dispositivos, también sin conexión</li>
+              <li><strong>Asistente de estudio con IA</strong> (Claude API) para resúmenes y repaso</li>
+              <li><strong>Metas, rachas, retos</strong> y resumen del año</li>
+              <li><strong>Comunidad y clubes</strong> de lectura</li>
+              <li><strong>Lectura en voz alta</strong>, búsqueda y PDF escaneados</li>
+              <li><strong>Suscripciones</strong> con Stripe en la web y RevenueCat en la app</li>
+              <li><strong>Notificaciones push</strong> con Firebase y app en 3 idiomas</li>
+              <li><strong>Panel de administración</strong> y roles</li>
+            </ul>
+            <ul class="chips" aria-label="Tecnologías de Estantia">
+              <li>Laravel 13</li><li>PHP 8.4</li><li>Flutter</li><li>PostgreSQL</li><li>Redis</li>
+              <li>Docker</li><li>Nginx</li><li>S3 / Cloudflare R2</li><li>Tailwind</li><li>Alpine.js</li>
+              <li>PDF.js</li><li>Firebase</li><li>RevenueCat</li><li>Stripe</li><li>Claude API</li>
+            </ul>
+            <div class="project__links">
+              <a class="btn btn--primary" href="https://estantia.app" target="_blank" rel="noopener">Visitar estantia.app</a>
+              <span class="soon">Próximamente en Google Play y App Store</span>
+            </div>
+          </div>
+
+          <div class="gallery" aria-label="Capturas de la app Estantia">
+            <div class="gallery__track" tabindex="0">
+              <figure><img src="assets/estantia/1-inicio.jpg" width="600" height="1304" loading="lazy" alt="Pantalla de inicio: seguir leyendo, meta diaria y racha"><figcaption>Inicio</figcaption></figure>
+              <figure><img src="assets/estantia/2-lector.jpg" width="600" height="1304" loading="lazy" alt="Lector de PDF"><figcaption>Lector</figcaption></figure>
+              <figure><img src="assets/estantia/3-progreso.jpg" width="600" height="1304" loading="lazy" alt="Estadísticas de progreso de lectura"><figcaption>Progreso</figcaption></figure>
+              <figure><img src="assets/estantia/4-retos.jpg" width="600" height="1304" loading="lazy" alt="Retos de lectura"><figcaption>Retos</figcaption></figure>
+              <figure><img src="assets/estantia/5-repaso.jpg" width="600" height="1304" loading="lazy" alt="Repaso con asistente de IA"><figcaption>Repaso</figcaption></figure>
+              <figure><img src="assets/estantia/6-mi-anio.jpg" width="600" height="1304" loading="lazy" alt="Resumen del año"><figcaption>Mi año</figcaption></figure>
+              <figure><img src="assets/estantia/7-comunidad.jpg" width="600" height="1304" loading="lazy" alt="Comunidad de lectores"><figcaption>Comunidad</figcaption></figure>
+              <figure><img src="assets/estantia/8-club.jpg" width="600" height="1304" loading="lazy" alt="Club de lectura"><figcaption>Club</figcaption></figure>
+            </div>
+            <div class="gallery__controls">
+              <button type="button" class="gallery__btn" data-dir="-1" aria-label="Capturas anteriores">←</button>
+              <button type="button" class="gallery__btn" data-dir="1" aria-label="Capturas siguientes">→</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Aprendizaje Contable -->
+        <article class="project project--split">
+          <a class="browser" href="https://aprendizajecontable.com.pe/" target="_blank" rel="noopener" aria-label="Abrir aprendizajecontable.com.pe">
+            <span class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>aprendizajecontable.com.pe</span></span>
+            <img src="assets/aprendizaje/web.jpg" width="1200" height="750" loading="lazy" alt="Página de inicio de Aprendizaje Contable">
+          </a>
+          <div class="project__intro">
+            <h3>Aprendizaje Contable</h3>
+            <p class="project__tag">Proyecto freelance · Web, Android e iOS</p>
+            <p>
+              Plataforma de capacitación en contabilidad y tributación para un centro de formación
+              de Chiclayo. Desarrollé la web, el sistema de cursos y la app móvil sincronizada con el contenido.
+            </p>
+            <ul class="features">
+              <li><strong>Tienda de cursos</strong> con carrito y pasarelas de pago</li>
+              <li><strong>Aulas virtuales</strong> con exámenes automatizados</li>
+              <li><strong>Webinars, suscripciones</strong>, libros y blog</li>
+              <li><strong>App en Flutter</strong> publicada en Google Play y App Store</li>
+            </ul>
+            <ul class="chips" aria-label="Tecnologías de Aprendizaje Contable">
+              <li>Laravel</li><li>PHP</li><li>Flutter</li><li>MySQL</li><li>Tailwind</li><li>JavaScript</li><li>Pasarelas de pago</li>
+            </ul>
+            <div class="project__links">
+              <a class="btn btn--primary" href="https://aprendizajecontable.com.pe/" target="_blank" rel="noopener">Ver la web</a>
+              <a class="btn btn--ghost" href="https://play.google.com/store/apps/details?id=com.apredizajecontable.aprendizajecontable&amp;hl=es_PE" target="_blank" rel="noopener">Google Play</a>
+              <a class="btn btn--ghost" href="https://apps.apple.com/pe/app/aprendizaje-contable/id6759639935" target="_blank" rel="noopener">App Store</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experiencia -->
+    <section id="experiencia" class="section section--alt">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="kicker">Experiencia</p>
+          <h2>Dónde he trabajado</h2>
+        </header>
+        <ol class="timeline">
+          <li>
+            <p class="timeline__date">Mar 2021 — Presente</p>
+            <div>
+              <h3>Programador · RHGO 24 S.A.C.</h3>
+              <ul>
+                <li>Diseño y desarrollo de APIs REST en Laravel que consumen las aplicaciones Android.</li>
+                <li>Integración con dispositivos biométricos ZKTeco mediante su SDK oficial y protocolos propietarios, incluida la sincronización de huellas.</li>
+                <li>Autenticación JWT/OAuth y mecanismos de seguridad para datos sensibles.</li>
+                <li>Gestión de bases de datos MySQL transaccionales y Oracle en proyectos corporativos.</li>
+                <li>Frontend de sistemas de administración con JavaScript y CSS.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <p class="timeline__date">Freelance</p>
+            <div>
+              <h3>Desarrollador independiente</h3>
+              <ul>
+                <li>Tres plataformas e-learning de formación contable: backend en Laravel, frontend con Tailwind y app en Flutter.</li>
+                <li>E-commerce de cursos con pasarelas de pago y aulas virtuales con exámenes automatizados.</li>
+                <li>Bases de datos MySQL preparadas para alta demanda de contenido.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <p class="timeline__date">Ene 2019 — Mar 2019</p>
+            <div>
+              <h3>Prácticas preprofesionales · Municipalidad Provincial de Chiclayo</h3>
+              <ul>
+                <li>Análisis y desarrollo de software en Java con PostgreSQL.</li>
+                <li>Especificación de los programas solicitados.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <p class="timeline__date">Formación</p>
+            <div>
+              <h3>Bachiller en Ingeniería de Sistemas · Universidad Nacional Pedro Ruiz Gallo</h3>
+              <ul><li>Egresado del tercio superior.</li></ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Stack -->
+    <section id="stack" class="section">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="kicker">Stack</p>
+          <h2>Con qué trabajo</h2>
+        </header>
+        <div class="stack">
+          <div class="stack__group">
+            <h3>Backend</h3>
+            <ul class="chips"><li>PHP 8</li><li>Laravel</li><li>APIs REST</li><li>Sanctum · JWT · OAuth</li><li>Colas y tareas programadas</li><li>Java</li><li>Python</li></ul>
+          </div>
+          <div class="stack__group">
+            <h3>Móvil</h3>
+            <ul class="chips"><li>Flutter</li><li>Dart</li><li>Firebase Cloud Messaging</li><li>RevenueCat</li><li>Publicación en Google Play y App Store</li></ul>
+          </div>
+          <div class="stack__group">
+            <h3>Frontend</h3>
+            <ul class="chips"><li>JavaScript</li><li>Tailwind CSS</li><li>Alpine.js</li><li>Vue</li><li>Vite</li><li>Blade</li><li>PDF.js</li></ul>
+          </div>
+          <div class="stack__group">
+            <h3>Datos</h3>
+            <ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>Oracle</li><li>Redis</li></ul>
+          </div>
+          <div class="stack__group">
+            <h3>Infraestructura</h3>
+            <ul class="chips"><li>Docker</li><li>Nginx</li><li>Linux · Hetzner</li><li>S3 · Cloudflare R2</li><li>Git</li></ul>
+          </div>
+          <div class="stack__group">
+            <h3>Pagos e IA</h3>
+            <ul class="chips"><li>Stripe</li><li>Pasarelas de pago</li><li>Suscripciones en apps</li><li>Claude API</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section contact">
+      <div class="wrap contact__inner">
+        <div>
+          <p class="kicker">Contacto</p>
+          <h2>¿Tienes un proyecto en mente?</h2>
+          <p>Escríbeme y te respondo lo antes posible.</p>
+        </div>
+        <ul class="contact__list">
+          <li><a href="https://wa.me/51979749304" target="_blank" rel="noopener"><span>WhatsApp</span>+51 979 749 304</a></li>
+          <li><a href="mailto:antonyflorespaz@hotmail.com"><span>Correo</span>antonyflorespaz@hotmail.com</a></li>
+          <li><a href="https://www.linkedin.com/in/jos%C3%A9-antony-flores-paz-ab6266243/" target="_blank" rel="noopener"><span>LinkedIn</span>José Antony Flores Paz</a></li>
+          <li><a href="https://github.com/AntonyFP-7" target="_blank" rel="noopener"><span>GitHub</span>AntonyFP-7</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">© <span id="year">2026</span> José Antony Flores Paz</div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

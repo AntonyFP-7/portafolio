@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Estantia">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7B5CFF"/>
+      <stop offset="0.55" stop-color="#6237E8"/>
+      <stop offset="1" stop-color="#FF6B6B"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EEE8FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <!-- Libro abierto -->
+  <path d="M256 176c-38-30-92-40-146-30v214c54-10 108 0 146 30z" fill="url(#page)"/>
+  <path d="M256 176c38-30 92-40 146-30v214c-54-10-108 0-146 30z" fill="#FFFFFF"/>
+  <!-- Líneas de texto -->
+  <g stroke="#C9BCFF" stroke-width="10" stroke-linecap="round">
+    <path d="M146 196c26-3 52 0 76 10M146 236c26-3 52 0 76 10M146 276c26-3 52 0 76 10"/>
+  </g>
+  <!-- Marcapáginas: la app recuerda dónde te quedaste -->
+  <path d="M318 112h52v124l-26-20-26 20z" fill="#FFC145"/>
+  <path d="M318 112h52v16h-52z" fill="#FFB020"/>
+</svg>
